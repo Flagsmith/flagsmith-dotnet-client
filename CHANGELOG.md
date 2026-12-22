@@ -1,5 +1,22 @@
 # Changelog
 
+## [10.2.1](https://github.com/Flagsmith/flagsmith-dotnet-client/compare/v10.2.0...v10.2.1) (2026-12-22)
+
+
+### Dependency Updates
+
+* Update dependency Flagsmith.EngineTest/EngineTestData to v3.13.2 ([#198](https://github.com/Flagsmith/flagsmith-dotnet-client/issues/198)) ([12dd6af](https://github.com/Flagsmith/flagsmith-dotnet-client/commit/12dd6af26ac992fe2925aa99d26c5105158f3ef9))
+* Update dependency System.Text.Json to 10.0.16 [SECURITY] ([#232](https://github.com/Flagsmith/flagsmith-dotnet-client/issues/232)) ([99a034b](https://github.com/Flagsmith/flagsmith-dotnet-client/commit/99a034b87265add1161387cd14effb5052056a2c))
+* Update Flagsmith.Benchmarks/CodSpeed/instrument-hooks digest to b8a85ec ([#225](https://github.com/Flagsmith/flagsmith-dotnet-client/issues/225)) ([7b5a8b6](https://github.com/Flagsmith/flagsmith-dotnet-client/commit/7b5a8b6dae849fbda08b4123b4ed6ff0dce06ddd))
+
+
+### CI
+
+* Add explicit read-only `GITHUB_TOKEN` permissions to Formatting & Tests workflow ([#229](https://github.com/Flagsmith/flagsmith-dotnet-client/issues/229)) ([abb7167](https://github.com/Flagsmith/flagsmith-dotnet-client/commit/abb71677a479b7739b0f488c358bceee9fe5e657))
+* Publish from a protected environment and pin actions ([#230](https://github.com/Flagsmith/flagsmith-dotnet-client/issues/230)) ([a8099d3](https://github.com/Flagsmith/flagsmith-dotnet-client/commit/a8099d340078859cda499fc23a1a5e60717899b7))
+* Update sdk-spec to v0.10.1 ([#231](https://github.com/Flagsmith/flagsmith-dotnet-client/issues/231)) ([fa256be](https://github.com/Flagsmith/flagsmith-dotnet-client/commit/fa256bedd071436fe212cb70eb988e2d24a7e823))
+* Upload release asset from a separate job with `contents: write` ([#223](https://github.com/Flagsmith/flagsmith-dotnet-client/issues/223)) ([2dc1671](https://github.com/Flagsmith/flagsmith-dotnet-client/commit/2dc1671dcff2dabb34fb48bfe1127ba1e60807ab))
+
 ## [10.2.0](https://github.com/Flagsmith/flagsmith-dotnet-client/compare/v10.1.0...v10.2.0) (2026-11-23)
 
 
